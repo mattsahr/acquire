@@ -1,0 +1,30 @@
+{
+	"name": "acquire",
+	"version": "0.0.1",
+	"private": true,
+	"scripts": {
+		"dev": "vite dev",
+		"build": "vite build",
+		"preview": "vite preview",
+		"lint": "eslint ."
+	},
+	"devDependencies": {
+		"@sveltejs/adapter-auto": "^1.0.0",
+		"@sveltejs/adapter-static": "^1.0.0",
+		"@sveltejs/kit": "^1.0.0",
+		"eslint": "^8.28.0",
+		"eslint-plugin-svelte3": "^4.0.0",
+		"svelte": "^3.54.0",
+		"svelte-outclick": "^3.3.3",
+		"vite": "^4.0.0"
+	},
+	"type": "module",
+	"dependencies": {
+		"@svelteuidev/composables": "^0.7.7",
+		"@svelteuidev/core": "^0.7.7",
+		"lodash.clonedeep": "^4.5.0",
+		"svelte-icons": "^2.1.0",
+		"svelte-number-spinner": "^0.8.0",
+		"svelte-preprocess": "^5.0.0"
+	}
+}
